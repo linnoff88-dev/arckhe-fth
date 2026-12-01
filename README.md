@@ -1,8 +1,8 @@
 # FTH - FormaêÂ§êÂ£o TecnolêÂ³gica em Humanoides
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -111,7 +111,7 @@ bundle exec jekyll serve
 ### Estrutura de Pastas
 
 ```
-FTH/
+arckhe-fth/
 ê¢âÅê¢ââ¬ê¢ââ¬ _config.yml           # ConfiguraêÂ§êÂ£o Jekyll
 ê¢âÅê¢ââ¬ê¢ââ¬ index.md              # Homepage
 ê¢âÅê¢ââ¬ê¢ââ¬ niveis.md             # PêÂ¡gina de nêÂ­veis
@@ -194,7 +194,7 @@ Este projeto êÂ© licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
 - ê°Å¸âÂ§ Email: linnoff88-dev@gmail.com
 - ê°Å¸âÂ¬ Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
-- ê°Å¸Ââº Issues: [GitHub Issues](https://github.com/linnoff88-dev/FTH/issues)
+- ê°Å¸Ââº Issues: [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fth/issues)
 - ê°Å¸ÅÂ Site: [https://linnoff88-dev.github.io/
 
 ---
@@ -209,6 +209,6 @@ Este projeto êÂ© licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
