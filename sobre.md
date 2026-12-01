@@ -227,7 +227,7 @@ Após ver o lançamento do Tesla Optimus e Figure 01, percebemos: **robôs human
 
 ### Geral
 - 📧 Email: **linnoff88-dev@gmail.com**
-- 🌐 Site: **https://linnoff88-dev.github.io/
+- 🌐 Site: **https://linnoff88-dev.github.io/arckhe-fth/
 - 💬 Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
 
 ### Imprensa

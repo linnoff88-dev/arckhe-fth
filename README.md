@@ -1,72 +1,68 @@
-# FTH - FormaêÂ§êÂ£o TecnolêÂ³gica em Humanoides
+[![arckhe-fth — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-fth/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# FTH - Formação Tecnológica em Humanoides
 
+🤖 **Do Zero ao Robô Autônomo**
 
-ê°Å¸Â¤â **Do Zero ao RobêÂ´ AutêÂ´nomo**
-
-Programa educacional completo de robêÂ³tica humanoide e inteligêÂªncia artificial, acessêÂ­vel a todas as pessoas independente do background tecnolêÂ³gico.
+Programa educacional completo de robótica humanoide e inteligência artificial, acessível a todas as pessoas independente do background tecnológico.
 
 ---
 
-## ê°Å¸ÅÅ¸ Sobre o Projeto
+## 🌟 Sobre o Projeto
 
-O **FTH** democratiza o acesso ao conhecimento em robêÂ³tica humanoide e IA atravêÂ©s de um programa estruturado em 4 nêÂ­veis progressivos, desde o explorador iniciante atêÂ© o profissional criador de startups.
+O **FTH** democratiza o acesso ao conhecimento em robótica humanoide e IA através de um programa estruturado em 4 níveis progressivos, desde o explorador iniciante até o profissional criador de startups.
 
 ### Links Importantes
 
-- ê°Å¸ÅÂ **Site:** [https://linnoff88-dev.github.io/
-- ê°Å¸ââ **DocumentaêÂ§êÂ£o Completa:** [PRD](docs/prd.md)
-- ê°Å¸âÂ¬ **Comunidade:** [Discord FTH](https://discord.gg/fth-brasil)
-- ê°Å¸âÂ§ **Contato:** linnoff88-dev@gmail.com
+- 🌐 **Site:** [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
+- 📖 **Documentação Completa:** [PRD](docs/prd.md)
+- 💬 **Comunidade:** [Discord FTH](https://discord.gg/fth-brasil)
+- 📧 **Contato:** linnoff88-dev@gmail.com
 
 ---
 
-## ê°Å¸âÅ¡ Estrutura do Programa
+## 📚 Estrutura do Programa
 
-### ê°Å¸ÅÅ¸ NêÂ­vel 1: Explorador (12-15h) - GRATUITO
-- O que sêÂ£o robêÂ´s humanoides
+### 🌟 Nível 1: Explorador (12-15h) - GRATUITO
+- O que são robôs humanoides
 - Simuladores gratuitos
-- ProgramaêÂ§êÂ£o visual (drag-and-drop)
-- **Projeto:** RobêÂ´ que anda e responde comandos de voz
+- Programação visual (drag-and-drop)
+- **Projeto:** Robô que anda e responde comandos de voz
 
-### ê¢Å¡Â¡ NêÂ­vel 2: Criador (35-45h) - GRATUITO
-- Python para robêÂ³tica
-- ROS 2 bêÂ¡sico
+### ⚡ Nível 2: Criador (35-45h) - GRATUITO
+- Python para robótica
+- ROS 2 básico
 - Sensores e controle
-- Aprendizado por ReforêÂ§o introdutêÂ³rio
-- **Projeto:** Comportamento autêÂ´nomo
+- Aprendizado por Reforço introdutório
+- **Projeto:** Comportamento autônomo
 
-### ê°Å¸âÂ¥ NêÂ­vel 3: Desenvolvedor (50-60h) - PREMIUM
-- Algoritmos avanêÂ§ados de RL (PPO, SAC)
-- VisêÂ£o Computacional
+### 🔥 Nível 3: Desenvolvedor (50-60h) - PREMIUM
+- Algoritmos avançados de RL (PPO, SAC)
+- Visão Computacional
 - Large Behavior Models (LBMs)
-- SimulaêÂ§êÂ£o massiva
+- Simulação massiva
 - **Projeto:** Sistema inteligente completo
 
-### ê°Å¸ââ NêÂ­vel 4: Profissional (30-40h) - PREMIUM
-- Modelos de negêÂ³cio
+### 👑 Nível 4: Profissional (30-40h) - PREMIUM
+- Modelos de negócio
 - Sim-to-Real transfer
-- AplicaêÂ§êÂµes comerciais
-- **Projeto:** Startup ou aplicaêÂ§êÂ£o real
+- Aplicações comerciais
+- **Projeto:** Startup ou aplicação real
 
 ---
 
-## ê°Å¸Å½Â¯ Trilhas TemêÂ¡ticas
+## 🎯 Trilhas Temáticas
 
-AlêÂ©m dos nêÂ­veis têÂ©cnicos, escolha sua trilha de aplicaêÂ§êÂ£o:
+Além dos níveis técnicos, escolha sua trilha de aplicação:
 
-- ê°Å¸Å½â **EducaêÂ§êÂ£o** - RobêÂ´s como ferramenta pedagêÂ³gica
-- ê°Å¸Â¤Â **Social** - Impacto em comunidades carentes
-- ê°Å¸âÂ¼ **Empreendedorismo** - Criar negêÂ³cios com robêÂ³tica
-- ê°Å¸âÂ¬ **Tecnologia AvanêÂ§ada** - Pesquisa e desenvolvimento
+- 🎓 **Educação** - Robôs como ferramenta pedagógica
+- 🤝 **Social** - Impacto em comunidades carentes
+- 💼 **Empreendedorismo** - Criar negócios com robótica
+- 🔬 **Tecnologia Avançada** - Pesquisa e desenvolvimento
 
 ---
 
-## ê°Å¸âºÂ ê¯Â¸Â Ferramentas Utilizadas
+## 🛠️ Ferramentas Utilizadas
 
 - **Simuladores:** NVIDIA Isaac Sim, Webots, Gazebo, MuJoCo
 - **Linguagens:** Python, ROS 2
@@ -75,31 +71,31 @@ AlêÂ©m dos nêÂ­veis têÂ©cnicos, escolha sua trilha de aplicaê�
 
 ---
 
-## ê°Å¸Å¡â¬ Como ComeêÂ§ar
+## 🚀 Como Começar
 
-1. Acesse o site: [https://linnoff88-dev.github.io/
-2. Navegue atêÂ© "NêÂ­veis"
-3. Comece pelo **NêÂ­vel 1 - Gratuito**
-4. Junte-se ao [Discord](https://discord.gg/fth-brasil) para tirar dêÂºvidas
+1. Acesse o site: [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
+2. Navegue até "Níveis"
+3. Comece pelo **Nível 1 - Gratuito**
+4. Junte-se ao [Discord](https://discord.gg/fth-brasil) para tirar dúvidas
 
 ---
 
-## ê°Å¸âÂ» Desenvolvimento Local (Contribuidores)
+## 💻 Desenvolvimento Local (Contribuidores)
 
-### PrêÂ©-requisitos
+### Pré-requisitos
 
 - Ruby 2.7+
 - Jekyll 4.3+
 - Git
 
-### InstalaêÂ§êÂ£o
+### Instalação
 
 ```bash
-# Clone o repositêÂ³rio
+# Clone o repositório
 git clone https://github.com/linnoff88-dev/FTH.git
 cd FTH
 
-# Instale as dependêÂªncias
+# Instale as dependências
 bundle install
 
 # Execute localmente
@@ -111,77 +107,77 @@ bundle exec jekyll serve
 ### Estrutura de Pastas
 
 ```
-arckhe-fth/
-ê¢âÅê¢ââ¬ê¢ââ¬ _config.yml           # ConfiguraêÂ§êÂ£o Jekyll
-ê¢âÅê¢ââ¬ê¢ââ¬ index.md              # Homepage
-ê¢âÅê¢ââ¬ê¢ââ¬ niveis.md             # PêÂ¡gina de nêÂ­veis
-ê¢âÅê¢ââ¬ê¢ââ¬ trilhas.md            # Trilhas temêÂ¡ticas
-ê¢âÅê¢ââ¬ê¢ââ¬ recursos.md           # Ferramentas e recursos
-ê¢âÅê¢ââ¬ê¢ââ¬ sobre.md              # Sobre o projeto
-ê¢âÅê¢ââ¬ê¢ââ¬ assets/
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ css/
-ê¢ââ       ê¢ââê¢ââ¬ê¢ââ¬ style.scss    # Estilos customizados
-ê¢âÅê¢ââ¬ê¢ââ¬ niveis/
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ nivel-1/          # ConteêÂºdo NêÂ­vel 1
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ nivel-2/          # ConteêÂºdo NêÂ­vel 2
-ê¢ââ   ê¢âÅê¢ââ¬ê¢ââ¬ nivel-3/          # ConteêÂºdo NêÂ­vel 3
-ê¢ââ   ê¢ââê¢ââ¬ê¢ââ¬ nivel-4/          # ConteêÂºdo NêÂ­vel 4
-ê¢ââê¢ââ¬ê¢ââ¬ docs/
-    ê¢ââê¢ââ¬ê¢ââ¬ prd.md            # Product Requirements Document
+FTH/
+├── _config.yml           # Configuração Jekyll
+├── index.md              # Homepage
+├── niveis.md             # Página de níveis
+├── trilhas.md            # Trilhas temáticas
+├── recursos.md           # Ferramentas e recursos
+├── sobre.md              # Sobre o projeto
+├── assets/
+│   └── css/
+│       └── style.scss    # Estilos customizados
+├── niveis/
+│   ├── nivel-1/          # Conteúdo Nível 1
+│   ├── nivel-2/          # Conteúdo Nível 2
+│   ├── nivel-3/          # Conteúdo Nível 3
+│   └── nivel-4/          # Conteúdo Nível 4
+└── docs/
+    └── prd.md            # Product Requirements Document
 ```
 
 ---
 
-## ê°Å¸Â¤Â Como Contribuir
+## 🤝 Como Contribuir
 
-ContribuiêÂ§êÂµes sêÂ£o muito bem-vindas!
+Contribuições são muito bem-vindas!
 
-### Tipos de ContribuiêÂ§êÂµes
+### Tipos de Contribuições
 
-- ê°Å¸âÂ Melhorias no conteêÂºdo dos mêÂ³dulos
-- ê°Å¸Ââº CorreêÂ§êÂµes de bugs ou typos
-- ê°Å¸âÂ¡ SugestêÂµes de novos recursos
-- ê°Å¸Å½Â¨ Melhorias no design
-- ê°Å¸ÅÂ TraduêÂ§êÂµes
+- 📝 Melhorias no conteúdo dos módulos
+- 🐛 Correções de bugs ou typos
+- 💡 Sugestões de novos recursos
+- 🎨 Melhorias no design
+- 🌍 Traduções
 
 ### Processo
 
-1. Fork o repositêÂ³rio
+1. Fork o repositório
 2. Crie uma branch: `git checkout -b feature/minha-contribuicao`
-3. FaêÂ§a suas mudanêÂ§as e commit: `git commit -m 'feat: adiciona nova funcionalidade'`
+3. Faça suas mudanças e commit: `git commit -m 'feat: adiciona nova funcionalidade'`
 4. Push para a branch: `git push origin feature/minha-contribuicao`
 5. Abra um Pull Request
 
 ---
 
-## ê°Å¸âÅ  Metas para 2026
+## 📊 Metas para 2026
 
-| MêÂ©trica | Objetivo |
+| Métrica | Objetivo |
 |---------|----------|
 | Alunos a formar | 1.000+ |
 | Escolas parceiras | 20+ |
 | Startups a criar | 10+ |
-| Projetos comunitêÂ¡rios | 10+ |
+| Projetos comunitários | 10+ |
 
 ---
 
-## ê°Å¸âÅ LicenêÂ§a
+## 📜 Licença
 
-Este projeto êÂ© licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
+Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
-- ê¢Åâ¦ VocêÂª pode: Compartilhar e adaptar o material
-- ê¢Å¡Â ê¯Â¸Â Sob as condiêÂ§êÂµes: AtribuiêÂ§êÂ£o, NêÂ£o-comercial, Compartilhamento igual
+- ✅ Você pode: Compartilhar e adaptar o material
+- ⚠️ Sob as condições: Atribuição, Não-comercial, Compartilhamento igual
 
 ---
 
-## ê°Å¸âÂ¥ Equipe
+## 👥 Equipe
 
-**Fundador:** Dr. linnoff88-dev
+**Fundador:** Dr. Inematds
 **Contato:** linnoff88-dev@gmail.com
 
 ---
 
-## ê°Å¸â¢Â Agradecimentos
+## 🙏 Agradecimentos
 
 - Noetix - Hardware educacional brasileiro
 - NVIDIA - Isaac Sim e suporte
@@ -190,25 +186,18 @@ Este projeto êÂ© licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
 ---
 
-## ê°Å¸âÅ¾ Contato e Suporte
+## 📞 Contato e Suporte
 
-- ê°Å¸âÂ§ Email: linnoff88-dev@gmail.com
-- ê°Å¸âÂ¬ Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
-- ê°Å¸Ââº Issues: [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fth/issues)
-- ê°Å¸ÅÂ Site: [https://linnoff88-dev.github.io/
-
----
-
-**Feito com ê¢ÂÂ¤ê¯Â¸Â para democratizar a robêÂ³tica no Brasil**
+- 📧 Email: linnoff88-dev@gmail.com
+- 💬 Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
+- 🐛 Issues: [GitHub Issues](https://github.com/linnoff88-dev/FTH/issues)
+- 🌐 Site: [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
 
 ---
 
-**êÅ¡ltima atualizaêÂ§êÂ£o:** 2025-10-29
-**VersêÂ£o:** 1.0.0
+**Feito com ❤️ para democratizar a robótica no Brasil**
 
 ---
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**Última atualização:** 2025-10-29
+**Versão:** 1.0.0
