@@ -172,7 +172,7 @@ Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
 ## 👥 Equipe
 
-**Fundador:** Dr. Inematds
+**Fundador:** Dr. ARCKHÉ AI
 **Contato:** linnoff88-dev@gmail.com
 
 ---
