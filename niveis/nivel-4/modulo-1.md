@@ -761,7 +761,7 @@ Parceria com rede de escolas (500 unidades)
 
 **Entrega:** BMC em PDF + 1 parágrafo sobre principais insights
 
-📥 [Download: Template BMC para Robótica](../recursos/bmc-template.pdf)
+📥 [Download: Template BMC para Robótica](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -789,7 +789,7 @@ Você quer alugar robôs recepcionistas para hotéis.
 
 **Ferramenta:** Use a planilha fornecida
 
-📥 [Download: Calculadora de Viabilidade](../recursos/viabilidade.xlsx)
+📥 [Download: Calculadora de Viabilidade](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -836,7 +836,7 @@ Slide 5: Pedido (30s)
 
 **Grave em vídeo e envie!**
 
-📤 [Upload: Seu Pitch](../projetos/pitch-upload)
+📤 [Upload: Seu Pitch](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -884,7 +884,7 @@ Slide 5: Pedido (30s)
 - Qual a média de preço que aceitariam pagar?
 - Quais objeções mais comuns (agrupar em temas)?
 
-📥 [Download: Template de Entrevista](../recursos/entrevista-template.docx)
+📥 [Download: Template de Entrevista](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -943,7 +943,7 @@ Slide 5: Pedido (30s)
 
 ### Entrega
 
-📤 [Upload: Plano de Negócio](../projetos/plano-upload)
+📤 [Upload: Plano de Negócio](https://linnoff88-dev.github.io/arckhe-fth/)
 
 **Prazo:** Até final do Módulo 4.1
 
@@ -989,7 +989,7 @@ Slide 5: Pedido (30s)
 - Pitch Deck Template (PowerPoint)
 - Customer Interview Script (Docs)
 
-[→ Acessar Biblioteca de Recursos](../recursos/)
+[→ Acessar Biblioteca de Recursos](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ### Casos de Estudo
 
@@ -999,19 +999,19 @@ Slide 5: Pedido (30s)
    - O quê: Robôs autônomos para varejo
    - Modelo: RaaS + SaaS analytics
    - Traçêo: 15 redes varejistas, R$ 3M ARR
-   - [Ver case completo](../casos/pollux)
+   - [Ver case completo](https://linnoff88-dev.github.io/arckhe-fth/)
 
 2. **RobotCare** (Sêo Paulo) [Fictício para exemplo]
    - O quê: Robôs de telepresença para hospitais
    - Modelo: Venda + assinatura software
    - Traçêo: 8 hospitais, partnership com Fleury
-   - [Ver case completo](../casos/robotcare)
+   - [Ver case completo](https://linnoff88-dev.github.io/arckhe-fth/)
 
 3. **Noetix** (Manaus)
    - O quê: Robô humanoide Bumi
    - Modelo: Venda hardware + SDK
    - Traçêo: 200+ unidades vendidas, presente em 12 países
-   - [Ver case completo](../casos/noetix)
+   - [Ver case completo](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 

@@ -1068,7 +1068,7 @@ for episode in range(100):
 - 10 screenshots mostrando diversidade
 - Relatório: quais parâmetros randomizou e por quê?
 
-📤 [Upload: Exercício 1](../projetos/ex1-upload)
+📤 [Upload: Exercício 1](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1088,7 +1088,7 @@ Você vai receber um "robô caixa-preta" (simulado). Seu trabalho:
 **Critério de sucesso:**
 - Erro < 5% vs parâmetros reais (que serêo revelados depois)
 
-📤 [Upload: Exercício 2](../projetos/ex2-upload)
+📤 [Upload: Exercício 2](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1110,7 +1110,7 @@ Você vai receber um "robô caixa-preta" (simulado). Seu trabalho:
 - `launch/control.launch.py`
 - Screenshot do container rodando
 
-📤 [Upload: Exercício 3](../projetos/ex3-upload)
+📤 [Upload: Exercício 3](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1153,7 +1153,7 @@ Você vai receber um "robô caixa-preta" (simulado). Seu trabalho:
 
 ### Entrega
 
-📤 [Upload: Projeto Final Módulo 4.2](../projetos/projeto-m2-upload)
+📤 [Upload: Projeto Final Módulo 4.2](https://linnoff88-dev.github.io/arckhe-fth/)
 
 **Prazo:** Até final do Módulo 4.2
 

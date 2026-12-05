@@ -14,7 +14,7 @@ O **FTH** democratiza o acesso ao conhecimento em robótica humanoide e IA atrav
 
 ### Links Importantes
 
-- 🌐 **Site:** [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
+- 🌐 **Site:** [https://linnoff88-dev.github.io/arckhe-fth/](https://linnoff88-dev.github.io/arckhe-fth/)
 - 📖 **Documentação Completa:** [PRD](docs/prd.md)
 - 💬 **Comunidade:** [Discord FTH](https://discord.gg/fth-brasil)
 - 📧 **Contato:** linnoff88-dev@gmail.com
@@ -73,7 +73,7 @@ Além dos níveis técnicos, escolha sua trilha de aplicação:
 
 ## 🚀 Como Começar
 
-1. Acesse o site: [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
+1. Acesse o site: [https://linnoff88-dev.github.io/arckhe-fth/](https://linnoff88-dev.github.io/arckhe-fth/)
 2. Navegue até "Níveis"
 3. Comece pelo **Nível 1 - Gratuito**
 4. Junte-se ao [Discord](https://discord.gg/fth-brasil) para tirar dúvidas
@@ -190,8 +190,8 @@ Este projeto é licenciado sob a [Creative Commons BY-NC-SA 4.0](LICENSE).
 
 - 📧 Email: linnoff88-dev@gmail.com
 - 💬 Discord: [Comunidade FTH](https://discord.gg/fth-brasil)
-- 🐛 Issues: [GitHub Issues](https://github.com/linnoff88-dev/FTH/issues)
-- 🌐 Site: [https://linnoff88-dev.github.io/arckhe-fth/FTH](https://linnoff88-dev.github.io/arckhe-fth/FTH)
+- 🐛 Issues: [GitHub Issues](https://github.com/linnoff88-dev/arckhe-fth//issues)
+- 🌐 Site: [https://linnoff88-dev.github.io/arckhe-fth/](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 

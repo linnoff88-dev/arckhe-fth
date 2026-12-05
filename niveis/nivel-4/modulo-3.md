@@ -1247,7 +1247,7 @@ D) Sua própria ideia
 - Semana 3-4: ...
 ```
 
-📤 [Upload: Exercício 1](../projetos/ex1-upload)
+📤 [Upload: Exercício 1](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1268,7 +1268,7 @@ D) Sua própria ideia
 
 **Critério:** Plano deve ser executável por alguém que nêo seja você!
 
-📤 [Upload: Exercício 2](../projetos/ex2-upload)
+📤 [Upload: Exercício 2](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1299,7 +1299,7 @@ graph TD
     C --> D[ROS 2 Topic]
 ```
 
-📤 [Upload: Exercício 3](../projetos/ex3-upload)
+📤 [Upload: Exercício 3](https://linnoff88-dev.github.io/arckhe-fth/)
 
 ---
 
@@ -1351,7 +1351,7 @@ graph TD
 
 ### Entrega
 
-📤 [Upload: Projeto Final Nível 4](../projetos/projeto-final-n4)
+📤 [Upload: Projeto Final Nível 4](https://linnoff88-dev.github.io/arckhe-fth/)
 
 **Prazo:** 4 semanas após início do Módulo 4.3
 
@@ -1526,4 +1526,4 @@ Você agora faz parte de uma elite de profissionais que dominam robótica humano
 
 ---
 
-[← Voltar ao Nível 4](index){: .btn} [🏠 Home](../../){: .btn .btn-primary}
+[← Voltar ao Nível 4](https://linnoff88-dev.github.io/arckhe-fth/){: .btn} [🏠 Home](../../){: .btn .btn-primary}

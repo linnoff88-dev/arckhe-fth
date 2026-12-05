@@ -221,7 +221,7 @@ O MIT desenvolveu uma técnica revolucionária chamada **HPT** que permite trein
 
 #### Conceito Central
 
-**Problema**: Dados de diferentes robôs têm diferentes espaços de observaçêo e açêo (câmeras diferentes, número de juntas diferente, sensores diferentes).
+**Problema**: Dados de diferentes robôs têm diferentes espaços de https://linnoff88-dev.github.io/arckhe-fth/ervaçêo e açêo (câmeras diferentes, número de juntas diferente, sensores diferentes).
 
 **Soluçêo HPT**: 
 - Arquitetura transformer que aprende representações compartilhadas
@@ -264,15 +264,15 @@ class HPTHumanoidPolicy:
         self.optimus_head = ActionHead(action_dim=28)
         self.unitree_g1_head = ActionHead(action_dim=23)
     
-    def forward(self, obs, robot_id):
-        # Processa observaçêo com stem específico
-        features = self.stems[robot_id](obs)
+    def forward(self, https://linnoff88-dev.github.io/arckhe-fth/, robot_id):
+        # Processa https://linnoff88-dev.github.io/arckhe-fth/ervaçêo com stem específico
+        features = self.stems[robot_id](https://linnoff88-dev.github.io/arckhe-fth/)
         
         # Representaçêo compartilhada
-        shared_repr = self.shared_trunk(features)
+        https://linnoff88-dev.github.io/arckhe-fth/ = self.shared_trunk(features)
         
         # Gera açêo com head específico
-        action = self.heads[robot_id](shared_repr)
+        action = self.heads[robot_id](https://linnoff88-dev.github.io/arckhe-fth/)
         
         return action
 ```
@@ -298,7 +298,7 @@ class HPTHumanoidPolicy:
 
 **Nível 2: Terrenos Complexos (RL + Percepçêo)**
 - Adicionar mapa de altura local (11×11 grid, 0.05m resoluçêo)
-- Geraçêo procedural de terrenos: rampas, escadas, obstáculos
+- Geraçêo procedural de terrenos: rampas, escadas, https://linnoff88-dev.github.io/arckhe-fth/táculos
 - Curriculum learning: começar plano → aumentar complexidade
 - Treinamento: 50-100M passos
 - Resultado: navegaçêo em ambientes nêo estruturados
@@ -326,16 +326,16 @@ class LatentLocomotionPolicy:
         
         # Política de alto nível
         self.high_level_policy = PPO(
-            obs_space=proprioception + heightmap,
+            https://linnoff88-dev.github.io/arckhe-fth/_space=proprioception + heightmap,
             action_space=latent_space(32)
         )
         
         # Controlador de baixo nível
         self.low_level_controller = PDController()
     
-    def act(self, obs):
+    def act(self, https://linnoff88-dev.github.io/arckhe-fth/):
         # Política escolhe ponto no espaço latente
-        z = self.high_level_policy(obs)
+        z = self.high_level_policy(https://linnoff88-dev.github.io/arckhe-fth/)
         
         # Decodifica para trajetória de juntas
         joint_trajectory = self.motion_vae.decode(z)
@@ -417,7 +417,7 @@ class LatentLocomotionPolicy:
    └─ Implantaçêo direta em hardware
 
 5. Execuçêo
-   └─ Robô executa tarefa observando vídeo em tempo real
+   └─ Robô executa tarefa https://linnoff88-dev.github.io/arckhe-fth/ervando vídeo em tempo real
 ```
 
 **Resultados Práticos**
@@ -493,7 +493,7 @@ class HumanoidRHyME:
 
 **1. Randomizaçêo de Domínio Agressiva**
 - Nêo apenas física (massa, atrito), mas também sensorial
-- Adicionar ruído realista a todas as observações
+- Adicionar ruído realista a todas as https://linnoff88-dev.github.io/arckhe-fth/ervações
 - Simular falhas de sensor e latência de comunicaçêo
 
 **2. Modelagem de Discrepância de Sistema**
@@ -669,7 +669,7 @@ ppo_manipulation:
 Semana 1: Locomoçêo Básica
 ├─ Dias 1-2: Caminhada em terreno plano
 ├─ Dias 3-4: Caminhada com perturbações
-└─ Dias 5-7: Navegaçêo com obstáculos simples
+└─ Dias 5-7: Navegaçêo com https://linnoff88-dev.github.io/arckhe-fth/táculos simples
 
 Semana 2: Manipulaçêo Básica
 ├─ Dias 1-3: Alcançar e tocar objetos
@@ -765,7 +765,7 @@ class G1LocomotionConfig:
     episode_length: int = 1000  # passos
     
     # Observaçêo (propriocepçêo + mapa de altura)
-    obs_dim: int = 235  # 23 DoF * 2 (pos+vel) + IMU(10) + heightmap(11*11) + cmd(3)
+    https://linnoff88-dev.github.io/arckhe-fth/_dim: int = 235  # 23 DoF * 2 (pos+vel) + IMU(10) + heightmap(11*11) + cmd(3)
     action_dim: int = 23  # Torques para 23 juntas
     
     # Recompensas
@@ -844,7 +844,7 @@ def main():
     
     # Criar agente PPO
     agent = PPO(
-        obs_dim=cfg.obs_dim,
+        https://linnoff88-dev.github.io/arckhe-fth/_dim=cfg.https://linnoff88-dev.github.io/arckhe-fth/_dim,
         action_dim=cfg.action_dim,
         **cfg.ppo
     )
@@ -902,30 +902,30 @@ class G1RealRobotController:
         self.cmd_publisher = ChannelPublisher("rt/lowcmd", LowCmd_)
         self.cmd = LowCmd_()
         
-        # Histórico de observações
-        self.obs_history = []
+        # Histórico de https://linnoff88-dev.github.io/arckhe-fth/ervações
+        self.https://linnoff88-dev.github.io/arckhe-fth/_history = []
         
-    def get_observation(self, robot_state):
-        """Construir vetor de observaçêo a partir do estado do robô"""
-        obs = np.zeros(235)
+    def get_https://linnoff88-dev.github.io/arckhe-fth/ervation(self, robot_state):
+        """Construir vetor de https://linnoff88-dev.github.io/arckhe-fth/ervaçêo a partir do estado do robô"""
+        https://linnoff88-dev.github.io/arckhe-fth/ = np.zeros(235)
         
         # Posições e velocidades das juntas (46)
-        obs[:23] = robot_state.joint_positions
-        obs[23:46] = robot_state.joint_velocities
+        https://linnoff88-dev.github.io/arckhe-fth/[:23] = robot_state.joint_positions
+        https://linnoff88-dev.github.io/arckhe-fth/[23:46] = robot_state.joint_velocities
         
         # IMU (10): orientaçêo (4 quat) + vel angular (3) + aceleraçêo linear (3)
-        obs[46:50] = robot_state.imu.quaternion
-        obs[50:53] = robot_state.imu.gyroscope
-        obs[53:56] = robot_state.imu.accelerometer
+        https://linnoff88-dev.github.io/arckhe-fth/[46:50] = robot_state.imu.quaternion
+        https://linnoff88-dev.github.io/arckhe-fth/[50:53] = robot_state.imu.gyroscope
+        https://linnoff88-dev.github.io/arckhe-fth/[53:56] = robot_state.imu.accelerometer
         
         # Mapa de altura (121): obtido de sensor de profundidade
         heightmap = robot_state.depth_camera.get_heightmap()
-        obs[56:177] = heightmap.flatten()
+        https://linnoff88-dev.github.io/arckhe-fth/[56:177] = heightmap.flatten()
         
         # Comando de velocidade (3): vx, vy, yaw_rate
-        obs[177:180] = self.current_velocity_command
+        https://linnoff88-dev.github.io/arckhe-fth/[177:180] = self.current_velocity_command
         
-        return obs
+        return https://linnoff88-dev.github.io/arckhe-fth/
     
     def control_loop(self):
         """Loop de controle em tempo real"""
@@ -936,13 +936,13 @@ class G1RealRobotController:
             # Obter estado do robô
             robot_state = self.get_robot_state()
             
-            # Construir observaçêo
-            obs = self.get_observation(robot_state)
-            obs_tensor = torch.FloatTensor(obs).unsqueeze(0)
+            # Construir https://linnoff88-dev.github.io/arckhe-fth/ervaçêo
+            https://linnoff88-dev.github.io/arckhe-fth/ = self.get_https://linnoff88-dev.github.io/arckhe-fth/ervation(robot_state)
+            https://linnoff88-dev.github.io/arckhe-fth/_tensor = torch.FloatTensor(https://linnoff88-dev.github.io/arckhe-fth/).unsqueeze(0)
             
             # Inferência da política
             with torch.no_grad():
-                action = self.policy(obs_tensor).squeeze(0).numpy()
+                action = self.policy(https://linnoff88-dev.github.io/arckhe-fth/_tensor).squeeze(0).numpy()
             
             # Converter açêo para comandos de motor
             self.send_motor_commands(action)
@@ -1082,7 +1082,7 @@ class VideoLearningPipeline:
         dataset = MotionDataset(motion_encoding)
         
         policy = BehaviorCloningPolicy(
-            obs_dim=235,
+            https://linnoff88-dev.github.io/arckhe-fth/_dim=235,
             action_dim=23,
             hidden_dim=512
         )
@@ -1092,9 +1092,9 @@ class VideoLearningPipeline:
         # Treinamento
         for epoch in range(100):
             for batch in dataset:
-                obs, action = batch
+                https://linnoff88-dev.github.io/arckhe-fth/, action = batch
                 
-                pred_action = policy(obs)
+                pred_action = policy(https://linnoff88-dev.github.io/arckhe-fth/)
                 loss = torch.nn.functional.mse_loss(pred_action, action)
                 
                 optimizer.zero_grad()

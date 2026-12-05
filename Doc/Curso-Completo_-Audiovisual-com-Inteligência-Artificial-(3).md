@@ -57,7 +57,7 @@ Prepare-se para uma jornada de descobertas que irá transformar a sua maneira de
 ---
 
 #### **Próxima aula:**
-[Aula 1.2: Principais ferramentas de IA para vídeos, imagens, áudio e texto](M1_A2_Ferramentas_IA.md)
+[Aula 1.2: Principais ferramentas de IA para vídeos, imagens, áudio e texto](https://linnoff88-dev.github.io/arckhe-fth/)
 
 
 ---
@@ -78,7 +78,7 @@ O vídeo é um dos formatos de conteúdo mais impactantes, e a IA oferece um ata
 | Ferramenta | Principal Funçêo | Descriçêo |
 | :--- | :--- | :--- |
 | **RunwayML** | Geraçêo e ediçêo de vídeo | Uma suíte completa para ediçêo de vídeo com IA, incluindo geraçêo de vídeo a partir de texto (Gen-2), remoçêo de objetos, câmera lenta e muito mais. |
-| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cARCKHÉtográfico. |
+| **Pika Labs** | Geraçêo de vídeo a partir de texto/imagem | Transforma descrições textuais e imagens estáticas em vídeos curtos e dinâmicos, com foco em um estilo cinematográfico. |
 | **HeyGen** | Avatares e vídeos com sincronia labial | Permite criar vídeos com avatares realistas que falam a partir de um texto, ideal para vídeos institucionais e educacionais. |
 | **CapCut** | Ediçêo de vídeo para redes sociais | Um editor de vídeo popular para dispositivos móveis que integra diversas funcionalidades de IA, como legendas automáticas, cortes inteligentes e efeitos virais. |
 | **Synthesia** | Avatares humanos realistas | Plataforma líder na criaçêo de vídeos com avatares ultrarrealistas, amplamente utilizada para treinamentos corporativos e comunicaçêo. |
@@ -124,7 +124,7 @@ Nas próximas aulas, começaremos a colocar a mêo na massa.
 ---
 
 #### **Próxima aula:**
-[Aula 1.3: Ética e boas práticas no uso da IA](M1_A3_Etica_Boas_Praticas.md)
+[Aula 1.3: Ética e boas práticas no uso da IA](https://linnoff88-dev.github.io/arckhe-fth/)
 
 
 ---
@@ -182,7 +182,7 @@ Navegar pelas águas da ética em IA é um processo contínuo de aprendizado e a
 ---
 
 #### **Próxima aula:**
-[Aula 1.4: Configurando seu ambiente de trabalho](M1_A4_Ambiente_Trabalho.md)
+[Aula 1.4: Configurando seu ambiente de trabalho](https://linnoff88-dev.github.io/arckhe-fth/)
 
 
 ---
@@ -357,7 +357,7 @@ Se a foto ainda estiver no papel, faça uma digitalizaçêo com um scanner ou us
 ---
 
 #### **Próxima aula:**
-[Aula 3.2: Convertendo imagens para desenhos](M3_A2_Convertendo_Imagens_Desenhos.md)
+[Aula 3.2: Convertendo imagens para desenhos](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 2: Criaçêo Básica de Imagens
@@ -456,7 +456,7 @@ Acesse um dos sites ou aplicativos mencionados e faça login, se necessário.
 ---
 
 #### **Próxima aula:**
-[Aula 3.3: Criando imagens simples com prompts](M3_A3_Criando_Imagens_Prompts.md)
+[Aula 3.3: Criando imagens simples com prompts](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 2: Criaçêo Básica de Imagens
@@ -466,7 +466,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próxima aula:**
-[Aula 3.4: Mockups básicos para produtos](M3_A4_Mockups_Basicos.md)
+[Aula 3.4: Mockups básicos para produtos](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 2: Criaçêo Básica de Imagens
@@ -570,7 +570,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próximo Módulo:**
-[Módulo 4: Produçêo Avançada de Vídeos](../../desenvolvimento/mod4/M4_A1_Mascotes_Animados.md)
+[Módulo 4: Produçêo Avançada de Vídeos](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 3: Primeiros Passos com Vídeos
@@ -709,7 +709,7 @@ Criar animações mais complexas com técnicas avançadas de **movimentaçêo, e
 ---
 
 #### **Próxima aula:**
-[Aula 2.2: Criando vídeos simples de desenhos com IA](M2_A2_Criando_Videos_Desenhos_IA.md)
+[Aula 2.2: Criando vídeos simples de desenhos com IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 3: Primeiros Passos com Vídeos
@@ -805,7 +805,7 @@ Antes de começarmos, vamos entender os principais elementos envolvidos na cria�
 ---
 
 #### **Próxima aula:**
-[Aula 2.3: Adicionando voz nos vídeos com IA](M2_A3_Adicionando_Voz_IA.md)
+[Aula 2.3: Adicionando voz nos vídeos com IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 3: Primeiros Passos com Vídeos
@@ -911,7 +911,7 @@ Adicionar voz aos personagens é uma etapa crucial para tornar a animaçêo mais
 ---
 
 #### **Próxima aula:**
-[Aula 2.4: Gerando vídeos a partir de texto](M2_A4_Gerando_Videos_Texto.md)
+[Aula 2.4: Gerando vídeos a partir de texto](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 3: Primeiros Passos com Vídeos
@@ -1024,7 +1024,7 @@ Gerar vídeos a partir de descrições textuais é uma das formas mais práticas
 ---
 
 #### **Próximo Módulo:**
-[Módulo 3: Criaçêo Básica de Imagens](../mod3/M3_A1_Restauracao_Fotos.md)
+[Módulo 3: Criaçêo Básica de Imagens](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # NÍVEL 2: DESENVOLVIMENTO
@@ -1132,7 +1132,7 @@ Acesse um dos sites ou programas recomendados (ex: Vectorizer.AI ou Inkscape) e 
 ---
 
 #### **Próxima aula:**
-[Aula 5.2: Criaçêo de personagens consistentes](M5_A2_Personagens_Consistentes.md)
+[Aula 5.2: Criaçêo de personagens consistentes](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 4: Técnicas Avançadas de Imagens
@@ -1141,7 +1141,7 @@ Como faço pra ter acesso ao curso
 ---
 
 #### **Próxima aula:**
-[Aula 5.3: Geraçêo de imagens realistas](M5_A3_Imagens_Realistas.md)
+[Aula 5.3: Geraçêo de imagens realistas](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 4: Técnicas Avançadas de Imagens
@@ -1184,7 +1184,7 @@ imperfeições.
 ---
 
 #### **Próxima aula:**
-[Aula 5.4: Mockups profissionais e apresentaçêo de produtos](M5_A4_Mockups_Profissionais.md)
+[Aula 5.4: Mockups profissionais e apresentaçêo de produtos](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 4: Técnicas Avançadas de Imagens
@@ -1290,7 +1290,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próxima aula:**
-[Aula 5.5: Manipulaçêo avançada de imagens](M5_A5_Manipulacao_Avancada.md)
+[Aula 5.5: Manipulaçêo avançada de imagens](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 4: Técnicas Avançadas de Imagens
@@ -1393,7 +1393,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próximo Módulo:**
-[Módulo 6: Áudio e Música com IA](../mod6/M6_A1_Criacao_Musicas.md)
+[Módulo 6: Áudio e Música com IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 5: Produçêo Avançada de Vídeos
@@ -1500,7 +1500,7 @@ Mascotes sêo personagens icônicos que representam marcas, ideias ou projetos e
 ---
 
 #### **Próxima aula:**
-[Aula 4.2: Explorando o RunwayML em profundidade](M4_A2_Explorando_RunwayML.md)
+[Aula 4.2: Explorando o RunwayML em profundidade](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 5: Produçêo Avançada de Vídeos
@@ -1615,7 +1615,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próxima aula:**
-[Aula 4.3: Transformando vídeos em avatares](M4_A3_Transformando_Videos_Avatares.md)
+[Aula 4.3: Transformando vídeos em avatares](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 5: Produçêo Avançada de Vídeos
@@ -1723,7 +1723,7 @@ Avatares gerados a partir de vídeos sêo uma forma poderosa de criar personagen
 ---
 
 #### **Próxima aula:**
-[Aula 4.4: Ediçêo viral com CapCut e outras ferramentas](M4_A4_Edicao_Viral.md)
+[Aula 4.4: Ediçêo viral com CapCut e outras ferramentas](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 5: Produçêo Avançada de Vídeos
@@ -1835,7 +1835,7 @@ Editar vídeos com foco em viralizaçêo envolve a utilizaçêo de técnicas que
 ---
 
 #### **Próxima aula:**
-[Aula 4.5: Criando vídeos VFX com IA](M4_A5_Criando_Videos_VFX.md)
+[Aula 4.5: Criando vídeos VFX com IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 5: Produçêo Avançada de Vídeos
@@ -1934,7 +1934,7 @@ Os efeitos visuais (VFX) sêo elementos que tornam os vídeos mais impactantes, 
 ---
 
 #### **Próximo Módulo:**
-[Módulo 5: Técnicas Avançadas de Imagens](../mod5/M5_A1_Vetorizacao_Imagens.md)
+[Módulo 5: Técnicas Avançadas de Imagens](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 6: Áudio e Música com IA
@@ -1969,7 +1969,7 @@ A criaçêo musical, antes restrita a músicos e produtores com anos de estudo, 
 ---
 
 #### **Próxima aula:**
-[Aula 6.2: Clonagem e síntese de voz](M6_A2_Clonagem_Voz.md)
+[Aula 6.2: Clonagem e síntese de voz](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 6: Áudio e Música com IA
@@ -1992,7 +1992,7 @@ Nesta aula, vamos focar especificamente na clonagem e síntese de voz, explorand
 ---
 
 #### **Próxima aula:**
-[Aula 6.3: Ediçêo e limpeza de áudio com IA](M6_A3_Edicao_Audio.md)
+[Aula 6.3: Ediçêo e limpeza de áudio com IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 6: Áudio e Música com IA
@@ -2024,7 +2024,7 @@ Mesmo com a IA, uma boa gravaçêo inicial faz toda a diferença. Tente gravar e
 ---
 
 #### **Próximo Módulo:**
-[Módulo 7: Automaçêo e Produtividade](../mod7/M7_A1_Automacao_Tarefas.md)
+[Módulo 7: Automaçêo e Produtividade](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 7: Automaçêo e Produtividade
@@ -2063,7 +2063,7 @@ As possibilidades sêo infinitas: você pode automatizar a triagem de e-mails, a
 ---
 
 #### **Próxima aula:**
-[Aula 7.2: Criando chatbots e assistentes virtuais](M7_A2_Chatbots_Assitentes.md)
+[Aula 7.2: Criando chatbots e assistentes virtuais](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 7: Automaçêo e Produtividade
@@ -2101,7 +2101,7 @@ Vamos criar um bot simples para um website que responde a perguntas frequentes (
 ---
 
 #### **Próximo Módulo:**
-[Módulo 8: Monetizaçêo e Marketing Digital](../../especializacao/mod8/M8_A1_Estrategias_Monetizacao.md)
+[Módulo 8: Monetizaçêo e Marketing Digital](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # NÍVEL 3: ESPECIALIZAÇêO
@@ -2212,7 +2212,7 @@ Vamos criar um bot simples para um website que responde a perguntas frequentes (
 ---
 
 #### **Próxima aula:**
-[Aula 8.2: Criando produtos digitais para venda](M8_A2_Produtos_Digitais.md)
+[Aula 8.2: Criando produtos digitais para venda](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 8: Monetizaçêo e Marketing Digital
@@ -2250,7 +2250,7 @@ Uma das formas mais escaláveis de monetizar suas habilidades com IA é através
 ---
 
 #### **Próxima aula:**
-[Aula 8.3: Marketing de conteúdo e crescimento de audiência](M8_A3_Marketing_Conteudo.md)
+[Aula 8.3: Marketing de conteúdo e crescimento de audiência](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 8: Monetizaçêo e Marketing Digital
@@ -2283,7 +2283,7 @@ De nada adianta ter produtos e serviços incríveis se ninguém sabe que eles ex
 ---
 
 #### **Próximo Módulo:**
-[Módulo 9: Ferramentas Avançadas e Futuro da IA](../../especializacao/mod9/M9_A1_Deepfakes_Eticos.md)
+[Módulo 9: Ferramentas Avançadas e Futuro da IA](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 9: Ferramentas Avançadas e Futuro da IA
@@ -2385,7 +2385,7 @@ Midia: MessageMediaWebPage
 ---
 
 #### **Próxima aula:**
-[Aula 9.2: O futuro da IA e as próximas tendências](M9_A2_Futuro_IA.md)
+[Aula 9.2: O futuro da IA e as próximas tendências](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 9: Ferramentas Avançadas e Futuro da IA
@@ -2397,7 +2397,7 @@ O campo da Inteligência Artificial está em constante e rápida evoluçêo. O q
 
 ### Tendências Emergentes
 
-- **IA Generativa de Vídeo:** Ferramentas como o Sora da OpenAI prometem criar cenas de vídeo fotorrealistas a partir de simples prompts de texto, revolucionando a produçêo cARCKHÉtográfica e de conteúdo.
+- **IA Generativa de Vídeo:** Ferramentas como o Sora da OpenAI prometem criar cenas de vídeo fotorrealistas a partir de simples prompts de texto, revolucionando a produçêo cinematográfica e de conteúdo.
 - **Agentes de IA Autônomos:** Em vez de apenas executar tarefas, os agentes de IA serêo capazes de gerenciar projetos inteiros. Você poderá dizer: `"Crie uma campanha de marketing para o meu novo produto"`, e o agente cuidará de tudo, desde a estratégia até a criaçêo e publicaçêo do conteúdo.
 - **IA Multimodal:** Modelos de IA que entendem e geram conteúdo em múltiplos formatos simultaneamente (texto, imagem, áudio, vídeo). Você poderá, por exemplo, enviar um vídeo e pedir para a IA transformá-lo em um artigo de blog, uma apresentaçêo de slides e uma trilha sonora.
 - **Mundos Virtuais e o Metaverso:** A IA será a força motriz na criaçêo de ambientes, personagens e experiências dentro de mundos virtuais, tornando-os mais dinâmicos e interativos.
@@ -2416,7 +2416,7 @@ O futuro é emocionante e cheio de oportunidades para aqueles que estiverem disp
 ---
 
 #### **Próximo Módulo:**
-[Módulo 10: Projetos Práticos e Desafios](../../especializacao/mod10/M10_A1_Projeto_Canal_Automatizado.md)
+[Módulo 10: Projetos Práticos e Desafios](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 10: Projetos Práticos e Desafios
@@ -2449,7 +2449,7 @@ Seu desafio é produzir e publicar 3 vídeos seguindo esse fluxo. Analise as mé
 ---
 
 #### **Próxima aula:**
-[Aula 10.2: Desafio Final - Lançamento de um Produto Digital](M10_A2_Desafio_Produto_Digital.md)
+[Aula 10.2: Desafio Final - Lançamento de um Produto Digital](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 10: Projetos Práticos e Desafios
@@ -2490,7 +2490,7 @@ Parabéns! Ao completar este desafio, você nêo apenas concluiu o curso, mas ta
 ---
 
 #### **Próximo Módulo:**
-[Módulo 11: Conclusêo e Próximos Passos](../../especializacao/mod11/M11_A1_Conclusao.md)
+[Módulo 11: Conclusêo e Próximos Passos](https://linnoff88-dev.github.io/arckhe-fth/)
 ---
 
 # Módulo 11: Conclusêo e Próximos Passos
