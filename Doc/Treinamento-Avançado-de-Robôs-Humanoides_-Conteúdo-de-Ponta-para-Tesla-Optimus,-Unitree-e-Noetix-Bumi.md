@@ -221,7 +221,7 @@ O MIT desenvolveu uma técnica revolucionária chamada **HPT** que permite trein
 
 #### Conceito Central
 
-**Problema**: Dados de diferentes robôs têm diferentes espaços de https://linnoff88-dev.github.io/arckhe-fth/ervaçêo e açêo (câmeras diferentes, número de juntas diferente, sensores diferentes).
+**Problema**: Dados de diferentes robôs têm diferentes espaços de https://linnoff88-dev.github.io/ e açêo (câmeras diferentes, número de juntas diferente, sensores diferentes).
 
 **Soluçêo HPT**: 
 - Arquitetura transformer que aprende representações compartilhadas
@@ -265,7 +265,7 @@ class HPTHumanoidPolicy:
         self.unitree_g1_head = ActionHead(action_dim=23)
     
     def forward(self, https://linnoff88-dev.github.io/arckhe-fth/, robot_id):
-        # Processa https://linnoff88-dev.github.io/arckhe-fth/ervaçêo com stem específico
+        # Processa https://linnoff88-dev.github.io/ com stem específico
         features = self.stems[robot_id](https://linnoff88-dev.github.io/arckhe-fth/)
         
         # Representaçêo compartilhada
@@ -298,7 +298,7 @@ class HPTHumanoidPolicy:
 
 **Nível 2: Terrenos Complexos (RL + Percepçêo)**
 - Adicionar mapa de altura local (11×11 grid, 0.05m resoluçêo)
-- Geraçêo procedural de terrenos: rampas, escadas, https://linnoff88-dev.github.io/arckhe-fth/táculos
+- Geraçêo procedural de terrenos: rampas, escadas, https://linnoff88-dev.github.io/
 - Curriculum learning: começar plano → aumentar complexidade
 - Treinamento: 50-100M passos
 - Resultado: navegaçêo em ambientes nêo estruturados
@@ -493,7 +493,7 @@ class HumanoidRHyME:
 
 **1. Randomizaçêo de Domínio Agressiva**
 - Nêo apenas física (massa, atrito), mas também sensorial
-- Adicionar ruído realista a todas as https://linnoff88-dev.github.io/arckhe-fth/ervações
+- Adicionar ruído realista a todas as https://linnoff88-dev.github.io/
 - Simular falhas de sensor e latência de comunicaçêo
 
 **2. Modelagem de Discrepância de Sistema**
@@ -669,7 +669,7 @@ ppo_manipulation:
 Semana 1: Locomoçêo Básica
 ├─ Dias 1-2: Caminhada em terreno plano
 ├─ Dias 3-4: Caminhada com perturbações
-└─ Dias 5-7: Navegaçêo com https://linnoff88-dev.github.io/arckhe-fth/táculos simples
+└─ Dias 5-7: Navegaçêo com https://linnoff88-dev.github.io/ simples
 
 Semana 2: Manipulaçêo Básica
 ├─ Dias 1-3: Alcançar e tocar objetos
@@ -902,11 +902,11 @@ class G1RealRobotController:
         self.cmd_publisher = ChannelPublisher("rt/lowcmd", LowCmd_)
         self.cmd = LowCmd_()
         
-        # Histórico de https://linnoff88-dev.github.io/arckhe-fth/ervações
+        # Histórico de https://linnoff88-dev.github.io/
         self.https://linnoff88-dev.github.io/arckhe-fth/_history = []
         
     def get_https://linnoff88-dev.github.io/arckhe-fth/ervation(self, robot_state):
-        """Construir vetor de https://linnoff88-dev.github.io/arckhe-fth/ervaçêo a partir do estado do robô"""
+        """Construir vetor de https://linnoff88-dev.github.io/ a partir do estado do robô"""
         https://linnoff88-dev.github.io/arckhe-fth/ = np.zeros(235)
         
         # Posições e velocidades das juntas (46)
@@ -936,7 +936,7 @@ class G1RealRobotController:
             # Obter estado do robô
             robot_state = self.get_robot_state()
             
-            # Construir https://linnoff88-dev.github.io/arckhe-fth/ervaçêo
+            # Construir https://linnoff88-dev.github.io/
             https://linnoff88-dev.github.io/arckhe-fth/ = self.get_https://linnoff88-dev.github.io/arckhe-fth/ervation(robot_state)
             https://linnoff88-dev.github.io/arckhe-fth/_tensor = torch.FloatTensor(https://linnoff88-dev.github.io/arckhe-fth/).unsqueeze(0)
             
